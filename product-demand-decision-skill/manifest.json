@@ -1,0 +1,19 @@
+{
+  "name": "product-demand-decision-skill",
+  "version": "1.0.0",
+  "entrypoint": "skill.md",
+  "language": [
+    "zh-CN",
+    "en"
+  ],
+  "description": "Enterprise-grade AI Skill for product demand analysis and decision-making.",
+  "load_order": [
+    "skill.md",
+    "docs/decision_model_v5.md",
+    "docs/input_schema.md",
+    "docs/output_template.md",
+    "prompts/system_prompt.md",
+    "prompts/execution_prompt.md",
+    "prompts/self_challenge_prompt.md"
+  ]
+}
